@@ -164,7 +164,7 @@ const skills = [
 const recognition = [
   {
     label: 'Competitive programming',
-    items: ['Codeforces Expert · 1728 rating, top 5.2% of rated users', '500+ problems across LeetCode and Code360'],
+    items: ['Codeforces Expert · 1728 rating, top 5.2% of rated users', '700+ problems across LeetCode, Code360 and takeUforward · 330+ Medium, 80+ Hard'],
   },
   {
     label: 'Competitions & national ranks',
@@ -350,7 +350,7 @@ function CosmicAchievements() {
   return (
     <div className="cosmic-achievements" aria-label="Career highlights">
       <div className="achievement-planet achievement-planet--problems">
-        <div><strong>500+</strong><span>LeetCode + Code360</span><small>problems solved</small></div>
+        <div><strong>700+</strong><span>3 DSA platforms</span><small>problems solved</small></div>
       </div>
       <div className="achievement-planet achievement-planet--rating">
         <div><strong>1728</strong><span>Codeforces</span><small>Expert rating</small></div>
