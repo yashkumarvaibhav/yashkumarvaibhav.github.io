@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 
 import portrait from '../myPhoto.png';
 
-const resumeUrl = 'https://drive.google.com/file/d/1P6PexVC6MIq4473TwK33crijLTWUnJ8G/view?usp=sharing';
+const resumeUrl = '/resume_yashkumarvaibhav.pdf';
 
 const phone = { display: '+91 62076 94270', tel: 'tel:+916207694270', whatsapp: 'https://wa.me/916207694270' };
 
@@ -40,7 +40,7 @@ const projects = [
       'A Python observability platform that separates what an event explains in a traffic surge from what it cannot, and acts only on what a deterministic verifier confirms. Measured on a lab testbed with real telemetry, injected faults and held-out replays; delivered through a spec-driven AI-agent workflow.',
     stats: ['16.8 s autonomous MTTR', '0 false actions', '1,000+ tests'],
     stack: ['Python', 'Kafka', 'ClickHouse', 'PostgreSQL', 'Kubernetes', 'OpenTelemetry'],
-    live: 'https://sentinel.yashkumarvaibhav.me',
+    source: 'https://github.com/yashkumarvaibhav/sentinel',
     date: 'Jul 2026 — Present',
   },
   {
@@ -51,7 +51,6 @@ const projects = [
       'A team-built LLM assistant that works inside a user’s own Google Workspace, where nothing that changes mail or calendar runs without explicit approval. I owned the FastAPI backend: LangGraph approval flows that pause until the user decides, OAuth 2.0 across ten Workspace APIs, and replayable LLM test tapes.',
     stats: ['100+ API routes', '750+ tests', '50 OAuth scopes'],
     stack: ['FastAPI', 'React', 'TypeScript', 'LangGraph', 'Gemini', 'OpenAI', 'Docker'],
-    live: 'https://gwiz.yashkumarvaibhav.me',
     date: 'Mar 2026 — Jun 2026',
   },
   {
@@ -59,10 +58,10 @@ const projects = [
     title: 'Job Pilot',
     subtitle: 'Multi-tenant job-search CRM & outreach engine',
     description:
-      'A multi-tenant CRM that runs a job search end to end with deterministic automation, publicly deployed with open signup. Every automated Gmail send waits on per-message approval and a thread-proof stamp. I specified it as 50+ engineering tasks and delivered it through a spec-driven AI-agent workflow.',
+      'A multi-tenant CRM that runs a job search end to end with deterministic automation. Every automated Gmail send waits on per-message approval and a thread-proof stamp. I specified it as 50+ engineering tasks and delivered it through a spec-driven AI-agent workflow.',
     stats: ['880+ tests', '31 migrations', '60+ design decisions'],
     stack: ['Next.js', 'TypeScript', 'Node.js', 'SQLite', 'Drizzle', 'Gmail API', 'Vitest'],
-    live: 'https://jobpilot.yashkumarvaibhav.me',
+    source: 'https://github.com/yashkumarvaibhav/job-pilot',
     date: 'Aug 2026 — Present',
   },
   {
@@ -73,7 +72,6 @@ const projects = [
       'Answers “is this vehicle insured right now?” by querying five autonomous registries on synthetic data. A source that did not answer is a different type from one that answered nothing, so an outage never becomes a wrong verdict. A four-person IIIT-Delhi course project I led, delivered through a spec-driven AI-agent workflow.',
     stats: ['1,100+ tests', '5 sources, 4 storage engines', '53 ms vs 138 ms serial'],
     stack: ['Python', 'FastAPI', 'PostgreSQL', 'MariaDB', 'SQLite', 'asyncio'],
-    live: 'https://setu.yashkumarvaibhav.me',
     date: 'Sep 2026',
   },
   {
@@ -93,9 +91,8 @@ const projects = [
     subtitle: 'Security-hardened professional networking platform',
     description:
       'A team course project for Foundations of Computer Security at IIIT-Delhi, then attacked by the rest of the class. Messages are end-to-end encrypted in the browser, so the server stores only ciphertext, behind Argon2id, revocable JWT sessions, mandatory TOTP 2FA, a hash-chained audit log and a hardened nginx edge.',
-    stats: ['Defense: 1st of 25 teams', 'Offense: 1st of 82 testers', 'TOTP 2FA'],
+    stats: ['Defense: 1st of 25 teams', '3 VAPT remediation rounds', 'Browser-side E2EE'],
     stack: ['FastAPI', 'PostgreSQL', 'React', 'Nginx', 'Web Crypto API'],
-    live: 'https://vajrakavach.yashkumarvaibhav.me',
     source: 'https://github.com/yashkumarvaibhav/VajraKavach',
     date: 'Feb 2026 — Apr 2026',
   },
@@ -104,10 +101,10 @@ const projects = [
     title: 'CoExist Alert',
     subtitle: 'Edge early-warning platform for human–wildlife conflict',
     description:
-      'Team GitBoosters’ entry to the Code with Cisco 2026 Silver Flag CSR Challenge. The sensor field is simulated; Cisco Webex dispatch to the nearest guard is live. Unacknowledged alerts escalate responder tiers, and a dead sensor raises its own blind-spot alert. Delivered through a spec-driven AI-agent workflow.',
+      'Team GitBoosters’ entry to the Code with Cisco 2026 Silver Flag CSR Challenge. The sensor field is simulated; Webex dispatch to the nearest guard uses the real Cisco Webex API. Unacknowledged alerts escalate responder tiers, and a dead sensor raises its own blind-spot alert. Delivered through a spec-driven AI-agent workflow.',
     stats: ['280 unit tests', '18 Playwright specs', 'Live Webex dispatch'],
     stack: ['Next.js', 'TypeScript', 'SQLite', 'Drizzle', 'Cisco Webex', 'Playwright'],
-    live: 'https://coexist.yashkumarvaibhav.me',
+    source: 'https://github.com/yashkumarvaibhav/CoExist-Alert',
     date: 'Jul 2026',
   },
   {
@@ -118,7 +115,7 @@ const projects = [
       'A multi-tenant trading journal whose Monte-Carlo engine resamples the trader’s own realised R-multiples with a seeded PRNG, so a seed and input give byte-identical output. Kelly sizing is computed two ways, and every result is labelled “historical scenario, not a forecast”. Delivered through a spec-driven AI-agent workflow.',
     stats: ['158 unit tests', '19 Playwright specs', '12 migrations'],
     stack: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle', 'Web Workers', 'Vitest'],
-    live: 'https://tradevault.yashkumarvaibhav.me',
+    source: 'https://github.com/yashkumarvaibhav/TradeVault',
     date: 'Feb 2026 — Jun 2026',
   },
 ];
@@ -133,10 +130,10 @@ const experience = [
   },
   {
     company: 'SivaTech Solutions',
-    role: 'Software Engineer · Internship → Full-time Contract',
+    role: 'Software Engineer (Contract) · previously Intern',
     date: 'Jan 2023 — Mar 2025',
     detail:
-      'Joined as an intern, then continued on a full-time contract, building the C++ backend of a proprietary algorithmic trading platform: high-performance data structures and low-level optimizations for latency-critical order execution against live market-data feeds, across stocks, crypto and derivatives. Resolved race conditions in multithreaded components, optimized hot execution paths, debugged legacy systems, and developed signal-generation and order-execution logic.',
+      'Joined as an intern, then continued on contract, building the C++ backend of a proprietary algorithmic trading platform: high-performance data structures and low-level optimizations for latency-critical order execution against live market-data feeds, across stocks, crypto and derivatives. Resolved race conditions in multithreaded components, optimized hot execution paths, debugged legacy systems, and developed signal-generation and order-execution logic.',
   },
 ];
 
