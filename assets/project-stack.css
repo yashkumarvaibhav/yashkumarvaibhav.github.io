@@ -1,0 +1,20 @@
+.project-deck{position:relative}
+.project-deck-stage{position:relative}
+.deck-status,.stack-project-label{display:none}
+.project-deck.is-active .project-deck-stage{position:sticky;top:var(--deck-top);height:var(--deck-height);overflow:hidden;overflow:clip;isolation:isolate}
+.project-deck.is-active .project-detail-list{height:100%;position:relative;perspective:1400px}
+.project-deck.is-active .signal-project{position:absolute;left:0;right:0;top:0;height:var(--deck-card-height);margin:0;padding:57px 35px 29px;gap:45px;border:1px solid #aa795045!important;border-radius:22px;background:#1c1512;box-shadow:0 22px 60px #0003;transform-origin:50% 0;transition:none!important;will-change:transform;overflow:hidden}
+.project-deck.is-active .signal-project .project-copy h3{font-size:clamp(32px,3vw,45px);margin-top:12px}
+.project-deck.is-active .signal-project .project-copy>p:not(.project-subtitle){font-size:12px}
+.project-deck.is-active .signal-project .project-subtitle{font-size:15px;margin-bottom:15px}
+.project-deck.is-active .project-steps{flex-direction:row;border-left:0;border-bottom:1px solid var(--line);gap:15px;margin-top:18px}
+.project-deck.is-active .project-steps button{min-width:0;padding:11px 0;margin:0 0 -1px;gap:7px;border-left:0;border-bottom:2px solid transparent;font-size:10px;min-height:40px}
+.project-deck.is-active .project-steps button[aria-pressed=true]{border-bottom-color:var(--accent)}
+.project-deck.is-active .project-steps button>span{font-size:8px}
+.project-deck.is-active .signal-project .project-links{margin-top:20px;padding-top:15px}
+.project-deck.is-active .signal-project .project-view{min-height:330px}
+.project-deck.is-active .project-overview-art{min-height:310px}
+.project-deck.is-active .stack-project-label{position:absolute;left:26px;right:26px;top:14px;display:flex;justify-content:space-between;align-items:center;gap:20px;font-family:'DM Mono',monospace;font-size:8px;letter-spacing:.06em;color:#cda07e}
+.project-deck.is-active .stack-project-label>span:last-child{color:#826d5d;font-size:7px}
+.project-deck.is-active .deck-status{position:absolute;right:max(50px,calc((100vw - 1300px)/2));top:3px;display:block;z-index:15;font-size:8px;color:#b18f76;letter-spacing:.07em;pointer-events:none}
+@media(max-width:1350px){.project-deck.is-active .signal-project{gap:30px;padding-inline:29px}.project-deck.is-active .signal-project .project-copy h3{font-size:34px}.project-deck.is-active .signal-project .project-copy>p:not(.project-subtitle){font-size:11px}.project-deck.is-active .signal-project .project-subtitle{font-size:13px}.project-deck.is-active .project-steps{gap:10px}.project-deck.is-active .signal-project .project-links>.mono{font-size:7px}}

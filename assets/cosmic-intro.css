@@ -1,0 +1,27 @@
+html{scrollbar-gutter:stable}
+body.intro-running{overflow:hidden}
+.cosmic-intro{position:fixed;inset:0;z-index:500;display:grid;place-items:center;overflow:hidden;background:#080604;color:#f7eee6;isolation:isolate;opacity:1;transition:opacity .48s ease,visibility .48s}
+.cosmic-intro[hidden]{display:none}
+.cosmic-intro.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
+.cosmic-intro canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+.cosmic-intro:after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 47%,#08060466,transparent 62%),linear-gradient(0deg,#080604b0,transparent 35%,transparent 70%,#08060480);z-index:-1}
+.cosmic-intro-copy{text-align:center;padding:35px 24px;width:100%;transform:translateY(-3%);animation:intro-copy-in 1s ease both}
+.cosmic-intro-copy>.mono{font-size:9px;color:#dcaa82;letter-spacing:.23em;margin-bottom:24px}
+.cosmic-intro h2{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(40px,6.7vw,100px);font-weight:500;letter-spacing:-.05em;line-height:1.02;margin:0;text-shadow:0 3px 30px #0009}
+.cosmic-intro h2 span{display:block;color:#ffb379}
+.cosmic-intro-copy>p:last-of-type{color:#dbc7b7;font-size:12px;margin:23px auto 0;letter-spacing:.03em}
+.intro-track{width:min(260px,60vw);height:1px;background:#ff9b5728;margin:33px auto 0;overflow:hidden}
+.intro-track>span{display:block;height:100%;background:#ffb379;transform:scaleX(0);transform-origin:left;animation:intro-progress 3.4s linear forwards}
+.intro-skip{position:absolute;right:32px;bottom:30px;display:flex;align-items:center;gap:22px;border:1px solid #ff9b5745;border-radius:30px;padding:13px 20px;background:#15100ab0;color:#f4d5bb;font-size:11px;min-height:44px}
+.intro-coordinate{position:absolute;left:32px;bottom:38px;font-size:8px;color:#ad8060;letter-spacing:.12em}
+.intro-replay{border:0;background:none;padding:0;color:inherit;font-size:10px}
+.intro-actions{position:absolute;right:32px;bottom:30px;display:flex;align-items:center;gap:12px}
+.intro-actions .intro-skip{position:static}
+.cosmic-intro.is-paused .intro-track>span{animation-play-state:paused}
+.intro-pause{border:0;background:none;color:#c5a389;font-size:10px;min-height:44px;padding:10px}
+.site-motion{position:fixed;bottom:18px;right:18px;z-index:45;padding:10px 13px;background:#211813e8;border:1px solid #ff9b573d;border-radius:30px;font-size:10px;color:#d7b59c;backdrop-filter:blur(12px)}
+@keyframes intro-copy-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(-3%)}}
+@keyframes intro-progress{to{transform:scaleX(1)}}
+@media(max-width:650px){.cosmic-intro h2{font-size:clamp(40px,11.2vw,65px)}.cosmic-intro-copy>.mono{font-size:7px;letter-spacing:.17em;margin-bottom:20px}.cosmic-intro-copy>p:last-of-type{font-size:10px;max-width:260px;line-height:1.8}.intro-skip{right:20px;bottom:24px;padding:11px 16px}.intro-coordinate{left:20px;bottom:40px;font-size:6px;max-width:155px}.site-motion{bottom:12px;right:12px}}
+@media(prefers-reduced-motion:reduce){.cosmic-intro,.cosmic-intro-copy{transition:none;animation:none}.intro-track>span{animation:none}}
+@media(max-width:650px){.intro-actions{right:20px;bottom:24px;gap:7px}.intro-pause{font-size:9px;padding:8px}.intro-coordinate{bottom:92px}}
