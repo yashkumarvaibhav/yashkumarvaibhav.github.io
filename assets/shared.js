@@ -81,7 +81,7 @@ const projects = {
     ],
     "stack": "Next.js · TypeScript · Node.js · SQLite · Drizzle · Gmail API · Vitest",
     "source": "https://github.com/yashkumarvaibhav/job-pilot",
-    "live": "https://jobpilot.yashkumarvaibhav.me",
+    "live": "https://jobpilot.yashkumarvaibhav.in",
     "date": "Aug 2026 — Sep 2026",
     "nodes": [
       "Job search",
