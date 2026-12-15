@@ -1,6 +1,6 @@
 # Yash Kumar Vaibhav — portfolio
 
-Live website: https://yashkumarvaibhav.me/
+Live website: https://yashkumarvaibhav.in/
 
 The current implementation is the static `index.html` page and `assets/`, with no browser framework required. It includes nine projects, a reversible project-card deck on roomy desktop screens, individual project/lab views, compact Skills/Experience/Education scenes, eight unique award/certification cards, ten hero milestones and all profile/contact links.
 
@@ -14,6 +14,6 @@ Preview with `python3 -m http.server 8766 --bind 127.0.0.1 --directory dist` aft
 
 ## Publishing
 
-The existing GitHub Actions workflow builds pushes to `main` and deploys `dist/` to GitHub Pages. `CNAME` preserves `yashkumarvaibhav.me`. The legacy résumé URL `/resume_yashkumarvaibhav.pdf` is retained alongside `/assets/current-resume.pdf`.
+The existing GitHub Actions workflow builds pushes to `main` and deploys `dist/` to GitHub Pages. `CNAME` preserves `yashkumarvaibhav.in`. The legacy résumé URL `/resume_yashkumarvaibhav.pdf` is retained alongside `/assets/current-resume.pdf`.
 
 Supplied credentials and the provisional academic transcript are copied unchanged. Recognition uses one Cisco card rather than separate duplicate award and certificate entries. Image/logo attribution is in `ASSET-SOURCES.md`.
